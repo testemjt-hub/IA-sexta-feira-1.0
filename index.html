@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sexta-Feira IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sexta-Feira</h1>
+      <p>Assistente em português — fala, ouve e responde com GPT</p>
+    </header>
+
+    <main>
+      <div id="faceCanvasWrap">
+        <canvas id="faceCanvas" width="320" height="320"></canvas>
+      </div>
+
+      <div id="controls">
+        <button id="btnSpeak">🎤 Falar</button>
+        <button id="btnStop">⏹ Parar</button>
+        <button id="btnClear">🗑 Limpar chat</button>
+      </div>
+
+      <div id="thinking" class="hidden">
+        <div class="pulse"></div>
+        <p>Pensando...</p>
+      </div>
+
+      <div id="chat"></div>
+
+      <div id="inputRow">
+        <input id="textInput" placeholder="Digite sua mensagem..." />
+        <button id="btnSend">Enviar</button>
+      </div>
+    </main>
+
+    <footer>
+      <small>Rodando via Vercel — lembre de configurar OPENAI_API_KEY nas variáveis de ambiente</small>
+    </footer>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
